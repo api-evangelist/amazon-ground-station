@@ -2147,7 +2147,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-28T064118.yml:
+  kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -2201,21 +2201,6 @@ artifacts:
   kin/score-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-30T164151.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-31T095417.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T171331.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T200237.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-02T082323.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -2226,6 +2211,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-ground-station-lifecycle.yml:
@@ -2285,6 +2273,48 @@ artifacts:
   openapi/amazon-ground-station-versions-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  overlays/amazon-ground-station-agent-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-ground-station-config-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-ground-station-contact-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-ground-station-contacts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-ground-station-dataflow-endpoint-group-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-ground-station-ephemerides-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-ground-station-ephemeris-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-ground-station-groundstation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-ground-station-minute-usage-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-ground-station-missionprofile-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-ground-station-operations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-ground-station-satellite-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-ground-station-tags-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-ground-station-versions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/amazon-ground-station-packages.yml:
     method: searched
     evidence: declared in the artifact
